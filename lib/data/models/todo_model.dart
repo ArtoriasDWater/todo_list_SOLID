@@ -3,5 +3,5 @@ class TodoModel {
   final String title;
   bool isCompleted;
 
-  TodoModel({required this.id, required this.title, this.isCompleted = false});
+  TodoModel({required this.id, required this.title, this.isCompleted = true});
 }
